@@ -72,7 +72,7 @@ Proje, Separation of Concerns ilkesine uygun olarak katmanlı yapıda kurgulanm�
 <summary><b>Görselleri Görüntüle / Gizle (2 Ekran)</b></summary>
 <br/>
 
-| Giriş Yap (Login) | Kayıt Ol (Register) |
+| Giriş Yap  | Kayıt Ol  |
 | :---: | :---: |
 | <img alt="login" src="https://github.com/user-attachments/assets/52083ef4-8adb-48c9-859e-8838bf770d3f" /> | <img alt="register" src="https://github.com/user-attachments/assets/68d34efd-99b3-41de-8669-9ef21e79e97f" /> |
 

@@ -38,13 +38,13 @@ Proje, Separation of Concerns ilkesine uygun olarak katmanlı yapıda kurgulanm�
 
 ## ✨ Öne Çıkan Özellikler
 
-### 👤 Üye Paneli (Member Area)
+### 👤 Üye Paneli
 - Üye kayıt, giriş ve profil güncelleme işlemleri
 - Destinasyon listeleme, detay inceleme ve yorum yapma
 - Aktif, geçmiş ve onay bekleyen rezervasyonların takibi
 - Rehber başvurusu ve duyuru görüntüleme
 
-### 🛠️ Yönetici Paneli (Admin Area)
+### 🛠️ Yönetici Paneli
 - Dashboard üzerinden anlık istatistik ve grafik takibi
 - Destinasyon, rehber, duyuru ve yorum yönetimi 
 - Rezervasyon onay/iptal süreçleri

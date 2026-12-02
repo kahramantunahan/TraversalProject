@@ -1,0 +1,21 @@
+﻿@model GetDestinationByIdQueryResult
+
+@{
+    ViewData["Title"] = "GetDestination";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+<h2>Lokasyon Düzenleme Sayfası</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="destinationId" />
+    <label>Şehir</label>
+    <input type="text" asp-for="city" class="form-control" />
+    <br />
+    <label>Gün-Gece</label>
+    <input type="text" asp-for="dayNight" class="form-control" />
+    <br />
+    <label>Fiyat</label>
+    <input type="text" asp-for="price" class="form-control" />
+    <br />
+    <button class="btn btn-outline-success">Lokasyon Bilgilerini Güncelle</button>
+</form>

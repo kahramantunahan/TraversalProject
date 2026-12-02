@@ -1,0 +1,31 @@
+﻿@using TraversalCoreProje.Areas.Admin.Models
+@model List<ApiMovieViewModel>
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+    int sayac = 0;
+}
+
+<h1>Index</h1>
+
+<table class="table table-striped">
+    <tr>
+        <th class="text-center">#</th>
+        <th class="text-center">Film Adı</th>
+        <th class="text-center">Puanı</th>
+        <th class="text-center">Çıkış Yılı</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        sayac += 1;
+        <tr>
+            <td>@sayac</td>
+            <td class="text-center" style="zoom: 90%;"><b>@item.Series_Title</b></td> 
+            <td>@item.IMDB_Rating</td>
+            <td>@item.Released_Year</td>
+        </tr>
+    }
+</table>
+
+
+<script src="~/sneat/assets/js/ui-modals.js"></script>

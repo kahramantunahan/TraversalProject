@@ -88,7 +88,7 @@ Proje, Separation of Concerns ilkesine uygun olarak katmanlı yapıda kurgulanm�
 | Slider Alanı | Popüler Rotalar - 1 |
 | :---: | :---: |
 | <img alt="1HPSlider" src="https://github.com/user-attachments/assets/0bd494e5-e94c-462a-921f-b55b33f60ff9" /> | <img alt="2HPPopular" src="https://github.com/user-attachments/assets/f1fa110f-fb7e-4042-a34f-d6017c08ea98" /> |
-| **Popüler Rotalar - 2** | **İstatistikler** |
+| **Popüler Rotalar - 2** | **İstatistikler ve Öne Çıkanlar** |
 | <img alt="3HPPopular2" src="https://github.com/user-attachments/assets/e49b83cf-ab25-4c04-b4c8-da5052bdf061" /> | <img alt="4HPStat" src="https://github.com/user-attachments/assets/272237b5-12d2-4d6a-9c97-0878c9a6de02" /> |
 | **Öne Çıkanlar** | **Müşteri Yorumları** |
 | <img alt="5HPMore" src="https://github.com/user-attachments/assets/915c1dc9-d92e-42d2-9634-1e53f9a7c5cf" /> | <img alt="6HPComment" src="https://github.com/user-attachments/assets/484a2f03-0e8e-4d7d-82f6-3716eb1e1ee7" /> |
@@ -130,7 +130,7 @@ Proje, Separation of Concerns ilkesine uygun olarak katmanlı yapıda kurgulanm�
 <summary><b>Görselleri Görüntüle / Gizle (6 Ekran)</b></summary>
 <br/>
 
-| Profil Bilgileri | Geçmiş Rotalar |
+| Profil Bilgileri | Son Rotalar |
 | :---: | :---: |
 | <img alt="MemberProfile" src="https://github.com/user-attachments/assets/0e016205-941a-4d7c-bc03-2aff0631da53" /> | <img alt="LastRoutes" src="https://github.com/user-attachments/assets/2ee8cb01-5d3c-4ee1-85a5-e167e060631b" /> |
 | **Aktif Rotalar** | **Yeni Rezervasyon Oluşturma** |
